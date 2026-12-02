@@ -108,7 +108,9 @@ export default class About extends Component {
 									in <b>scientific research, disease investigation <br></br>and evidence-based problem-solving</b>.
 									My curiosity about data and technology gradually led me to taking <br></br>extra technical trainings from the <b>
 										WorldQuant University</b> on Data Science, Machine and Deep Learning, and <br></br>Artificial Intelligence.
-									
+										I am also pursing a Master's degree in <b>Epizootiology</b> at the University of Ibadan, Ibadan, where I am applying these technologies
+										and spatio-temporal techniques to understand the clientele distribution and dynamics of vecter-borne diseases
+										distribution at the Veterinary Teaching Hospital, University of Ibadan.  					
 									<br></br><hr></hr>Today, I build AI-Powered applications, intelligent agentic systems, machine learning models and
 									data-driven systems. <br></br>I am constantly looking for ways to apply these technologies to solve global health challenges.
 								</p>
