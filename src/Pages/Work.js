@@ -154,7 +154,7 @@ export default class Work extends Component {
 											The system is designed to automate the digitization of clinical records, improving efficiency and accuracy in record-keeping.
 										</p>
 										<p>
-											This is a part of the Centre for Control and Prevention of Zoonoses (CCPZ) project at the University of Ibadan, Nigeria.
+											This is a part of my MSc project in Epizootiology at the University of Ibadan, Nigeria.
 											The project is aimed at improving the management of clinical records and enhancing the overall veterinary healthcare delivery system.
 
 											{/* &nbsp;As an active contributor of the PM team, I was involved in <strong> researching key market opportunities
